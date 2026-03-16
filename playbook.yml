@@ -1,0 +1,13 @@
+---
+- name: Simple Ansible Demo
+  hosts: all
+  become: true
+
+  tasks:
+    - name: Ping the host
+      ansible.builtin.ping:
+
+    - name: Create a demo file
+      ansible.builtin.copy:
+        dest: /tmp/demo.txt
+        content: "Hello from Ronnie Ansible demo!\n"
